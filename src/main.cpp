@@ -856,7 +856,9 @@ void setup()
 {
     auto cfg = M5.config();
     M5Cardputer.begin(cfg, true);
-    M5Cardputer.Display.setRotation(1);
+    // Rotation 0 is already landscape in M5GFX 0.3.2, so 1 would be portrait. Check, do not assume.
+    auto& lcd = M5Cardputer.Display;
+    if (lcd.width() < lcd.height()) lcd.setRotation(lcd.getRotation() ^ 1);
     cv.setColorDepth(16);
     if (!cv.createSprite(240, 135)) {
         M5Cardputer.Display.print("Out of memory");
