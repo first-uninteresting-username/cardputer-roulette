@@ -36,3 +36,7 @@ Lines between numbers are bets too: splits, streets, corners, six lines, trios a
 
 A bet covering n numbers pays 36/n - 1 to 1. On zero, all outside bets lose (no la partage).
 There are no table limits. Bankrolls are capped at 999,999,999.
+
+## License
+
+[GPL-3.0](LICENSE)
